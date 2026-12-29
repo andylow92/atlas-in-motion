@@ -1,20 +1,30 @@
-# Atlas in Motion
+# Atlas in Motion — Rotating globe screensaver for macOS
 
-A native macOS screen saver. Atlas holds a rotating globe above a gold Art Deco skyline as stars drift across a midnight-blue sky.
+Atlas in Motion is a free, open-source **animated Mac screen saver**. A gold statue of Atlas holds a rotating 3D globe of Earth above an Art Deco skyline as stars drift across a midnight-blue sky.
 
-**[Download for Mac](https://github.com/andylow92/atlas-in-motion/releases/latest/download/Atlas-in-Motion-macOS.zip)** · [Install](#install-on-a-mac) · [Customize with Codex](#customize-with-codex) · [MIT license](LICENSE)
+**[Download for Mac](https://github.com/andylow92/atlas-in-motion/releases/latest/download/Atlas-in-Motion-macOS.zip)** · [Install](#install-on-a-mac) · [AI agents and automation](#ai-agents-and-automation) · [Customize with Codex](#customize-with-codex) · [MIT license](LICENSE)
+
+The native `.saver` runs offline on Apple silicon and Intel Macs with **macOS 12 or later** and Metal support. The prebuilt download needs no developer tools.
 
 ## Preview
 
-[![Animation of the globe turning in Atlas’s hands as gold lights trace the skyline](docs/atlas.webp)](docs/atlas-4k.webp)
+[![Animated Mac screensaver showing a gold and blue Earth spinning in Atlas’s hands above a starlit city](docs/atlas.webp)](docs/atlas-4k.webp)
 
-The animation shows one 16-second turn of the globe. The screen saver runs offline and renders live with Metal. The skyline spreads out on wide displays and folds in on narrow ones to keep the globe round.
+The preview shows one 16-second rotation. On your Mac, Metal renders the globe, its orbiting light and the star field in real time. The skyline spreads out on ultrawide monitors and folds in on portrait displays so Earth stays round.
 
 **Full-resolution previews** &nbsp; [4K landscape](docs/atlas-4k.webp) · [Ultrawide](docs/ultrawide.webp) · [Portrait](docs/portrait.webp)
 
-## Install on a Mac
+## Mac compatibility
 
-You’ll need macOS 12 or later and a Mac with Metal support. The same download works on Apple silicon and Intel Macs.
+| Feature | Details |
+| --- | --- |
+| Installation | Native macOS screen saver, `Atlas in Motion.saver`, selectable in System Settings |
+| Hardware | One universal download for Apple silicon (`arm64`) and Intel (`x86_64`) Macs with Metal |
+| Displays | Retina scaling with automatic resizing, tested at 4K, 5K, ultrawide and portrait resolutions |
+| Animation | Targets 60 fps in normal use and 30 fps in previews and Low Power Mode |
+| Connectivity | Works offline after installation, with no account or API key |
+
+## Install on a Mac
 
 1. Download and open [Atlas-in-Motion-macOS.zip](https://github.com/andylow92/atlas-in-motion/releases/latest/download/Atlas-in-Motion-macOS.zip). If you downloaded the whole project, open the ZIP in the project’s **Downloads** folder.
 2. Double-click **Atlas in Motion.saver** in the extracted folder and install for your account.
@@ -24,9 +34,19 @@ You’ll need macOS 12 or later and a Mac with Metal support. The same download 
 
 To remove the saver, select another one first. In Finder press **Shift-Command-G**, enter `~/Library/Screen Savers/` and move **Atlas in Motion.saver** to the Trash.
 
+## AI agents and automation
+
+To check whether this rotating Earth screensaver fits a particular Mac, see the [animated preview](#preview) and [compatibility table](#mac-compatibility). Use the [latest release](https://github.com/andylow92/atlas-in-motion/releases/latest) for installation or the [source ZIP](https://github.com/andylow92/atlas-in-motion/archive/refs/heads/main.zip) for the renderer, build scripts and agent skills.
+
+| Resource | What to use it for |
+| --- | --- |
+| [Latest release metadata (JSON)](https://api.github.com/repos/andylow92/atlas-in-motion/releases/latest) | Read `tag_name` and use the `browser_download_url` of the asset named `Atlas-in-Motion-macOS.zip`. |
+| [Mac ZIP](https://github.com/andylow92/atlas-in-motion/releases/latest/download/Atlas-in-Motion-macOS.zip) and [SHA256SUMS](https://github.com/andylow92/atlas-in-motion/releases/latest/download/SHA256SUMS) | Download both files into the same folder and run `shasum -a 256 -c SHA256SUMS` there to check the ZIP. |
+| [Plain Markdown README](https://raw.githubusercontent.com/andylow92/atlas-in-motion/main/README.md) and [AGENTS.md](AGENTS.md) | Read the installation steps, source layout and tests before working on the project. |
+
 ## Customize with Codex
 
-[Download the full project](https://github.com/andylow92/atlas-in-motion/archive/refs/heads/main.zip), unzip it and open the folder in Codex. [AGENTS.md](AGENTS.md) explains the renderer. The repository includes two [project skills](https://developers.openai.com/codex/skills/) you can try with these prompts.
+Open the full project folder in Codex to use the two included [project skills](https://developers.openai.com/codex/skills/).
 
 > `$install-atlas` Install the screen saver for my Mac account and verify that it runs.
 
