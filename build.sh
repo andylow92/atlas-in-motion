@@ -70,12 +70,13 @@ if [[ $mode == package ]]; then
     archive='Atlas-in-Motion-macOS.zip'
     mkdir -p Downloads "$work/Atlas in Motion" "$work/unpacked"
     ditto --norsrc "build/$base" "$work/Atlas in Motion/$base"
-    cp docs/Install.txt "$work/Atlas in Motion/"
+    cp docs/Install.txt LICENSE "$work/Atlas in Motion/"
     ditto -c -k --norsrc --keepParent "$work/Atlas in Motion" "$work/$archive"
     ditto -x -k "$work/$archive" "$work/unpacked"
     unpacked="$work/unpacked/Atlas in Motion/$base"
     codesign --verify --strict --all-architectures "$unpacked"
     diff -qr "build/$base" "$unpacked"
+    cmp LICENSE "$work/unpacked/Atlas in Motion/LICENSE"
     mv "$work/$archive" Downloads/
     (cd Downloads && shasum -a 256 "$archive" > SHA256SUMS)
     echo "Ready to share Downloads/$archive"

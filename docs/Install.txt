@@ -13,5 +13,10 @@ If you see a warning, verify the source first. Apple explains the options
 at https://support.apple.com/en-us/102445. You can also review the source
 and build it locally using the project’s install.sh.
 
+Source, previews and updates
+https://github.com/andylow92/atlas-in-motion
+
+The MIT license is included in this folder.
+
 To remove it, choose another screen saver. In Finder press Shift-Command-G,
 enter ~/Library/Screen Savers/ and move only Atlas in Motion.saver to Trash.
