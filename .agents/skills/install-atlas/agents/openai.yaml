@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install Atlas in Motion"
+  short_description: "Install, update or check the Atlas Mac screen saver"
+  default_prompt: "Use $install-atlas to install Atlas in Motion for my Mac account and verify the installed copy."

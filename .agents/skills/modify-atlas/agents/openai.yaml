@@ -1,0 +1,4 @@
+interface:
+  display_name: "Modify Atlas in Motion"
+  short_description: "Edit the Atlas artwork or motion and test it on macOS"
+  default_prompt: "Use $modify-atlas to make the background stars subtler and show a preview with the globe unchanged."

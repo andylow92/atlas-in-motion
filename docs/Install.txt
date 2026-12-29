@@ -1,0 +1,17 @@
+Atlas in Motion 1.3 | Mac screen saver
+
+Use a Metal-capable Mac with macOS 12 or later. This bundle includes both
+Apple silicon and Intel builds. It runs offline.
+
+1. Double-click “Atlas in Motion.saver” and install it for your account.
+2. In System Settings, open Wallpaper → Screen Saver → Custom → Other.
+   On earlier macOS versions, search Settings for “Screen Saver”.
+3. Choose Atlas in Motion and preview it.
+
+Apple has not notarized this locally signed build. macOS may block it.
+If you see a warning, verify the source first. Apple explains the options
+at https://support.apple.com/en-us/102445. You can also review the source
+and build it locally using the project’s install.sh.
+
+To remove it, choose another screen saver. In Finder press Shift-Command-G,
+enter ~/Library/Screen Savers/ and move only Atlas in Motion.saver to Trash.

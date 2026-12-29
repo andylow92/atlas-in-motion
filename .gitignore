@@ -1,0 +1,10 @@
+.DS_Store
+._*
+/build/
+*.mp4
+*.saver/
+*.xcuserstate
+xcuserdata/
+.env
+*.p12
+*.mobileprovision
